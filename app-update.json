@@ -1,9 +1,9 @@
 {
   "packageName": "com.yilin.app",
-  "versionCode": 52,
-  "versionName": "1.0.51",
-  "apkUrl": "https://github.com/YvanLouise/YiLin/releases/download/v1.0.51/com.yilin.app-1.0.51-debug.apk",
-  "sha256": "e886a4b513d991d2f141b495458a51258c455140b7f5855273e99b85d056c87c",
-  "notes": "- 阅读内 AI 查词分开显示当前语境义和不含上下文的一般义；内置词典补充词形、音标与例句展示。\n- 角色扮演支持继续未完成的对话和回看历史原文，并保存对话输入与场景草稿。\n- Android 悬浮词典支持固定面板，查看释义时仍可滑动原应用；优化键盘打开时的查词工具入口。",
-  "publishedAt": "2026-11-19T15:03:33.409Z"
+  "versionCode": 53,
+  "versionName": "1.0.52",
+  "apkUrl": "https://github.com/YvanLouise/YiLin/releases/download/v1.0.52/com.yilin.app-1.0.52-debug.apk",
+  "sha256": "6cede0dede7dd652c265c4bbd0955bceea4e9dd6ef22f6ff8985c1a9a1a16bc1",
+  "notes": "- 优化写作页在手机上的排版。切换句子和退出时保留草稿，题目达标后可从评价下方继续。\n- 写作时可按外语词或中文释义搜索生词本与文章词表，一键插入作答，也可打开完整词典。\n- 优化中文导入的翻译提示，保留原文信息、视角与语气。AI 未返回音标时仍可显示词义。\n- 语音设置新增可选项，可在查词时提前缓存单词读音。",
+  "publishedAt": "2026-12-09T13:36:42.093Z"
 }
